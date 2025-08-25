@@ -3,7 +3,7 @@ FROM debian:bullseye-slim
 
 # Install necessary packages
 RUN apt-get update && \
-    apt-get install -y apache2 && \
+    apt-get install -y apache2 php && \
     rm -rf /var/lib/apt/lists/*
 
 # Create a directory to mount the SMB share
