@@ -1,9 +1,9 @@
 # Use an official Debian image
-FROM debian:bullseye-slim
+FROM debian:bookworm-slim
 
 # Install necessary packages
 RUN apt-get update && \
-    apt-get install -y apache2 php && \
+    apt-get install -y apache2 php php-curl && \
     rm -rf /var/lib/apt/lists/*
 
 # Create a directory to mount the SMB share
