@@ -1,5 +1,5 @@
 # Use an official Debian image
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 # Install necessary packages
 RUN apt-get update && \
